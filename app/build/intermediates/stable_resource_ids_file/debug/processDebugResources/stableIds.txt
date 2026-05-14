@@ -1,0 +1,16 @@
+com.suryashakti.solarmonitor:string/app_name = 0x7f030000
+com.suryashakti.solarmonitor:drawable/login_bg_solar = 0x7f020007
+com.suryashakti.solarmonitor:color/solar_gold = 0x7f010001
+com.suryashakti.solarmonitor:drawable/img_energy_dashboard = 0x7f020002
+com.suryashakti.solarmonitor:drawable/img_report_panels = 0x7f020005
+com.suryashakti.solarmonitor:drawable/img_login_hero = 0x7f020004
+com.suryashakti.solarmonitor:drawable/ic_sun_round = 0x7f020001
+com.suryashakti.solarmonitor:color/solar_green = 0x7f010002
+com.suryashakti.solarmonitor:color/solar_orange = 0x7f010004
+com.suryashakti.solarmonitor:drawable/img_login_cover = 0x7f020003
+com.suryashakti.solarmonitor:style/AppTheme = 0x7f040000
+com.suryashakti.solarmonitor:drawable/ic_sun = 0x7f020000
+com.suryashakti.solarmonitor:color/solar_ink = 0x7f010003
+com.suryashakti.solarmonitor:style/SplashTheme = 0x7f040001
+com.suryashakti.solarmonitor:drawable/img_solar_home = 0x7f020006
+com.suryashakti.solarmonitor:color/solar_cloud = 0x7f010000

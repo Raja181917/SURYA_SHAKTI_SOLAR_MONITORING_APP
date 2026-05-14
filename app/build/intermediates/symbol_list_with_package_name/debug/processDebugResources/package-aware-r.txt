@@ -1,0 +1,17 @@
+com.suryashakti.solarmonitor
+color solar_cloud
+color solar_gold
+color solar_green
+color solar_ink
+color solar_orange
+drawable ic_sun
+drawable ic_sun_round
+drawable img_energy_dashboard
+drawable img_login_cover
+drawable img_login_hero
+drawable img_report_panels
+drawable img_solar_home
+drawable login_bg_solar
+string app_name
+style AppTheme
+style SplashTheme

@@ -1,0 +1,134 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.suryashakti.solarmonitor"
+4    android:versionCode="4"
+5    android:versionName="4.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:5:5-79
+12-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:5:22-76
+13    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+13-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:6:5-81
+13-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:6:22-78
+14    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+14-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:7:5-79
+14-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:7:22-76
+15    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+15-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:8:5-77
+15-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:8:22-74
+16    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
+16-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:9:5-81
+16-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:9:22-78
+17    <uses-permission android:name="android.permission.VIBRATE" />
+17-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:10:5-66
+17-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:10:22-63
+18    <uses-permission android:name="android.permission.WAKE_LOCK" />
+18-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:11:5-68
+18-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:11:22-65
+19    <uses-permission android:name="com.google.android.gms.permission.AD_ID" />
+19-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:12:5-13:46
+19-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:12:22-76
+20    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+20-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:14:5-15:51
+20-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:14:22-74
+21
+22    <permission
+22-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:17:5-19:47
+23        android:name="com.suryashakti.solarmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+23-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:18:9-93
+24        android:protectionLevel="signature" />
+24-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:19:9-44
+25
+26    <uses-permission android:name="com.suryashakti.solarmonitor.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+26-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:21:5-109
+26-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:21:22-106
+27
+28    <application
+28-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:23:5-60:19
+29        android:name="com.suryashakti.solarmonitor.SuryaShaktiApp"
+29-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:24:9-39
+30        android:allowBackup="true"
+30-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:25:9-35
+31        android:debuggable="true"
+32        android:extractNativeLibs="false"
+33        android:icon="@drawable/ic_sun"
+33-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:26:9-40
+34        android:label="@string/app_name"
+34-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:27:9-41
+35        android:roundIcon="@drawable/ic_sun_round"
+35-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:28:9-51
+36        android:supportsRtl="true"
+36-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:29:9-35
+37        android:testOnly="true"
+38        android:theme="@style/AppTheme"
+38-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:30:9-40
+39        android:usesCleartextTraffic="false" >
+39-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:31:9-45
+40        <activity
+40-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:33:9-41:20
+41            android:name="com.suryashakti.solarmonitor.ui.splash.SplashActivity"
+41-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:34:13-53
+42            android:exported="true"
+42-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:35:13-36
+43            android:theme="@style/SplashTheme" >
+43-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:36:13-47
+44            <intent-filter>
+44-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:37:13-40:29
+45                <action android:name="android.intent.action.MAIN" />
+45-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:38:17-69
+45-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:38:25-66
+46
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:39:17-77
+47-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:39:27-74
+48            </intent-filter>
+49        </activity>
+50        <activity
+50-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:43:9-46:58
+51            android:name="com.suryashakti.solarmonitor.ui.auth.AuthActivity"
+51-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:44:13-49
+52            android:exported="false"
+52-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:45:13-37
+53            android:windowSoftInputMode="adjustResize" />
+53-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:46:13-55
+54        <activity
+54-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:48:9-51:58
+55            android:name="com.suryashakti.solarmonitor.ui.main.MainActivity"
+55-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:49:13-49
+56            android:exported="false"
+56-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:50:13-37
+57            android:windowSoftInputMode="adjustResize" />
+57-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:51:13-55
+58
+59        <receiver
+59-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:53:9-59:20
+60            android:name="com.suryashakti.solarmonitor.util.PeakSunReceiver"
+60-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:54:13-49
+61            android:exported="true" >
+61-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:55:13-36
+62            <intent-filter>
+62-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:56:13-58:29
+63                <action android:name="android.intent.action.BOOT_COMPLETED" />
+63-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:57:17-79
+63-->C:\Users\Dell\Downloads\ANDR\ANDR\app\src\main\AndroidManifest.xml:57:25-76
+64            </intent-filter>
+65        </receiver>
+66
+67        <service
+67-->[androidx.room:room-runtime:2.6.1] C:\Users\Dell\.gradle\caches\8.11.1\transforms\537f46b8746e0e7a6611fb819343c09a\transformed\room-runtime-2.6.1\AndroidManifest.xml:24:9-28:63
+68            android:name="androidx.room.MultiInstanceInvalidationService"
+68-->[androidx.room:room-runtime:2.6.1] C:\Users\Dell\.gradle\caches\8.11.1\transforms\537f46b8746e0e7a6611fb819343c09a\transformed\room-runtime-2.6.1\AndroidManifest.xml:25:13-74
+69            android:directBootAware="true"
+69-->[androidx.room:room-runtime:2.6.1] C:\Users\Dell\.gradle\caches\8.11.1\transforms\537f46b8746e0e7a6611fb819343c09a\transformed\room-runtime-2.6.1\AndroidManifest.xml:26:13-43
+70            android:exported="false" />
+70-->[androidx.room:room-runtime:2.6.1] C:\Users\Dell\.gradle\caches\8.11.1\transforms\537f46b8746e0e7a6611fb819343c09a\transformed\room-runtime-2.6.1\AndroidManifest.xml:27:13-37
+71    </application>
+72
+73</manifest>

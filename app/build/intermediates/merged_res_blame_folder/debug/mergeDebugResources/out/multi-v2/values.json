@@ -1,0 +1,116 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.suryashakti.solarmonitor.app-mergeDebugResources-7:/values/values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,101,146,192,236",
+                        "endColumns": "45,44,45,43,46",
+                        "endOffsets": "96,141,187,231,278"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "-1",
+                        "startColumns": "-1",
+                        "startOffsets": "-1"
+                    },
+                    "to": {
+                        "startLines": "7",
+                        "startColumns": "4",
+                        "startOffsets": "283",
+                        "endColumns": "49",
+                        "endOffsets": "328"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,418",
+                        "endLines": "7,14",
+                        "endColumns": "12,12",
+                        "endOffsets": "412,752"
+                    },
+                    "to": {
+                        "startLines": "8,15",
+                        "startColumns": "4,4",
+                        "startOffsets": "333,734",
+                        "endLines": "14,20",
+                        "endColumns": "12,12",
+                        "endOffsets": "729,1068"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\Dell\\.gradle\\daemon\\8.11.1\\com.suryashakti.solarmonitor.app-mergeDebugResources-7:\\values\\values.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "5,1,3,4,2",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "198,16,108,154,61",
+                        "endColumns": "45,44,45,43,46",
+                        "endOffsets": "239,56,149,193,103"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6",
+                        "startColumns": "4,4,4,4,4",
+                        "startOffsets": "55,101,146,192,236",
+                        "endColumns": "45,44,45,43,46",
+                        "endOffsets": "96,141,187,231,278"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endColumns": "49",
+                        "endOffsets": "61"
+                    },
+                    "to": {
+                        "startLines": "7",
+                        "startColumns": "4",
+                        "startOffsets": "283",
+                        "endColumns": "49",
+                        "endOffsets": "328"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Dell\\Downloads\\ANDR\\ANDR\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1,9",
+                        "startColumns": "4,4",
+                        "startOffsets": "16,418",
+                        "endLines": "7,14",
+                        "endColumns": "12,12",
+                        "endOffsets": "412,772"
+                    },
+                    "to": {
+                        "startLines": "8,15",
+                        "startColumns": "4,4",
+                        "startOffsets": "333,734",
+                        "endLines": "14,20",
+                        "endColumns": "12,12",
+                        "endOffsets": "729,1088"
+                    }
+                }
+            ]
+        }
+    ]
+}

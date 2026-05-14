@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="solar_cloud">#F4F7F4</color>
+    <color name="solar_gold">#F8B32D</color>
+    <color name="solar_green">#0E9F6E</color>
+    <color name="solar_ink">#15212B</color>
+    <color name="solar_orange">#F26C2F</color>
+    <string name="app_name">Surya Shakti</string>
+    <style name="AppTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F8F2</item>
+        <item name="android:navigationBarColor">#F7F8F2</item>
+        <item name="android:colorAccent">@color/solar_orange</item>
+    </style>
+    <style name="SplashTheme" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:statusBarColor">#F7F9F2</item>
+        <item name="android:navigationBarColor">#F7F9F2</item>
+        <item name="android:windowNoTitle">true</item>
+    </style>
+</resources>
